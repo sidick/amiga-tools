@@ -9,7 +9,7 @@ authors = ["Simon Dick <simond@irrelevant.org>"]
 repository = "https://github.com/sidick/amiga-tools"
 
 [workspace.dependencies]
-amiga-ffs = "0.4"
+amiga-ffs = "0.5"
 amiga-rdb = "0.4"
 amiga-rom = "0.5"
 
